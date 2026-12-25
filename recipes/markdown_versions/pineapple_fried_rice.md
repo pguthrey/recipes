@@ -39,6 +39,10 @@ Mix everything beforehand. Start with about 2/3 of this sauce, then add more aft
 
 - Before frying, break the cold rice apart with your hands. Sushi rice will still form some clusters. You don't need every grain completely separate.
 
+## Optional slab bacon
+
+Dice the slab bacon and cook it on the griddle until crisp. Set the bacon aside and use some of the rendered fat in place of the neutral oil. Taste before adding extra sauce since the bacon brings its own salt.
+
 ## Griddle Pineapple
 
 - Heat your griddle to about 400–425°F.
@@ -75,7 +79,7 @@ Mix everything beforehand. Start with about 2/3 of this sauce, then add more aft
 
 ## Finish 
 
-- Fold in the pineapple
+- Fold in the pineapple and the crisp slab bacon, if using.
 - Sprinkle sesame seeds
 - Cook another 1–2 minutes.
 - Garnish with with green onions 
