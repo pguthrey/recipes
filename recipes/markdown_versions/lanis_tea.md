@@ -1,7 +1,7 @@
 
 # Lani's Tea
 
-Once time I was in San Antonio for Chrismas. We were having drinks on the picturesque riverwalk at Domingo's, and I asked our mixologist Lani to make me a "Long island iced tea, but like for San Antonio - a San Antonio Iced Tea".
+One Christmas in San Antonio, we stopped for drinks at Domingo on the River Walk. Pierson asked our mixologist, Lani, for a San Antonio take on a Long Island iced tea.
 
 It was delicious and crisp. We were drinking it the whole trip. 
 

@@ -1,5 +1,1 @@
 # Las Vegas
-
-## Eats
-
-## Activities

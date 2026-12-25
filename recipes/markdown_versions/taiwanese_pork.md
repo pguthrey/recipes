@@ -1,7 +1,7 @@
 
 # Tawianese Fast - Braised Pork Belly
 
-I have tried to make slab bacon dishes many times, and they have previously been a hit at parties, but they still had a weird too-chewy texture that I have been seeking to eliminate. The answer was a two parter - blanching and pressure cooking. 
+Pierson’s slab bacon dishes were always a hit at parties, but he found the texture too chewy. He solved that by blanching the pork before pressure cooking it.
 
 ## Ingredient 
 

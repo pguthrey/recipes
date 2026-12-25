@@ -28,7 +28,7 @@
 
 ## Bay Area Activities
 
-- **Spina Farms**
+- **Spina Farms** — A pumpkin patch with dinosaurs, a corn maze, and a train ride. What more could you want?
 - **Filoli** — We love Filoli at Christmas, but Halloween is absolutely incredible. It’s a must-go for us.
 
 ## Bay Area Tiki
@@ -248,11 +248,7 @@ Venue guides: [The Search for the Ultimate Mai Tai](https://ultimatemaitai.com/t
 
 - **[Yujo](https://yujomakase.com/locations/)** — Pierson and Lyndsey had their first omakase experience here in Preston Valley Shopping Center. This Japanese restaurant offers a chef’s tasting menu and dry-aged sushi.
 
-### Activities {#dallas-activities}
-
 ## Denver
-
-### Eats {#denver-eats}
 
 ### Activities {#denver-activities}
 
@@ -322,11 +318,11 @@ Venue guides: [The Search for the Ultimate Mai Tai](https://ultimatemaitai.com/t
 
 - **[Eggslut](https://www.eggslut.com/locations)** — A casual spot for egg sandwiches on brioche.
 
-- **[Le Thai](https://lethaivegas.com/menu/)** — The fried rice was incredible, one of the best I’ve ever had. I remember it as duck fried rice.
+- **[Le Thai](https://lethaivegas.com/menu/)** — Pierson remembers the duck fried rice as one of the best fried rice dishes he’s ever had.
 
 - **[Bacchanal Buffet](https://www.caesars.com/caesars-palace/restaurants/bacchanal-buffet)** — An international buffet at Caesars Palace known for its seafood and carving stations.
 
-- **[Mott 32](https://mott32.com/las-vegas/whats-on)** — The best Peking duck I’ve ever had was here at the Venetian. This is also where Lyndsey realized she actually likes Peking duck. Preorder the 42-day applewood-roasted Peking duck. The Wagyu green beans were incredible, too.
+- **[Mott 32](https://mott32.com/las-vegas/whats-on)** — This is where Lyndsey discovered she likes Peking duck. The duck at Mott 32 is still the best she’s ever had. Preorder the 42-day applewood-roasted Peking duck. The Wagyu green beans were incredible, too.
 
 - **[Superfrico](https://spiegelworld.com/restaurants/superfrico/)** — Spiegelworld’s Italian American restaurant at The Cosmopolitan. It’s a little expensive, but our favorite dish is the fresh mozzarella they pull by hand right at the table.
 
@@ -356,8 +352,6 @@ Venue guides: [The Search for the Ultimate Mai Tai](https://ultimatemaitai.com/t
 
 - **[iXLB DimSum](https://www.ixlbdimsumeats.com/)** — We thought the dim sum was amazing. They have locations in Hollywood and Westwood.
 
-### Activities {#los-angeles-activities}
-
 ## Miami
 
 ### Eats {#miami-eats}
@@ -386,15 +380,13 @@ We love going to Napa, especially for the fun, touristy vineyards where the visi
 
 ### Eats {#new-orleans-eats}
 
-- **[Jacques-Imo’s](https://jacques-imos.com/)** — A lively Oak Street spot for New Orleans cooking, including savory shrimp and alligator sausage cheesecake.
+- **[Jacques-Imo’s](https://jacques-imos.com/)** — A lively Oak Street spot for New Orleans cooking, including savory shrimp and alligator sausage cheesecake. [**Godzilla Meets Fried Green Tomatoes**](https://deepfriedkudzu.com/2007/06/jacque-imos-new-orleans-la.html/) is a whole fried soft-shell crab perched on a stack of fried green tomatoes.
 - **[Commander’s Palace](https://www.commanderspalace.com/about)** — A Garden District landmark serving Creole cuisine and weekend jazz brunch.
 
 #### Po’boys
 
 - **[Parkway Bakery & Tavern](https://www.parkwaypoorboys.com/)** — The po’boys here are amazing. Parkway first opened in 1911.
 - **[Domilise’s Po-Boy & Bar](https://www.domilisespoboys.com/)** — Another spot for amazing po’boys. Look for the little yellow house with a hand-painted sign in Uptown.
-
-### Activities {#new-orleans-activities}
 
 ## New York City
 
@@ -408,26 +400,20 @@ We love going to Napa, especially for the fun, touristy vineyards where the visi
 
 - **[Domingo](https://www.domingorestaurant.com/domingo)** — This River Walk restaurant is where [Lani’s Tea](../recipes/lanis_tea.html) got its start. We asked Lani for a San Antonio take on a Long Island iced tea and ended up ordering it the whole trip.
 
-### Activities {#san-antonio-activities}
-
 ## San Diego
 
 ### Eats {#san-diego-eats}
 
 - **[Mothership](https://sdarchitecture.org/project/mothership/)** — One of the best tiki bars we’ve ever been to. It feels like an alien spacecraft landed on Earth and someone turned it into a tiki bar. You’ll find it in South Park.
 
-### Activities {#san-diego-activities}
-
 ## Santa Fe
-
-### Eats {#santa-fe-eats}
 
 ### Activities {#santa-fe-activities}
 
-- **Meow Wolf Santa Fe** is Lyndsey’s favorite Meow Wolf location.
+- **[House of Eternal Return](https://meowwolf.com/visit/santa-fe)** is Lyndsey’s favorite Meow Wolf experience.
 
 ## Zürich, Switzerland {#zurich}
 
 ### Eats {#zurich-eats}
 
-- **[Le Dézaley](https://le-dezaley.ch/)** — On our trip to Zürich, I went out for fondue by myself at this spot with a little outdoor patio near Oberdorf. It was the best fondue I’ve ever had.
+- **[Le Dézaley](https://le-dezaley.ch/)** — On our trip to Zürich, Lyndsey went out for fondue by herself at this spot with a little outdoor patio near Oberdorf. It was the best fondue she’s ever had.

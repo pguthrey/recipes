@@ -1,5 +1,1 @@
 # San Antonio
-
-## Eats
-
-## Activities

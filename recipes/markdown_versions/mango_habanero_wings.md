@@ -12,10 +12,12 @@
 - Cider Vinegar
 - Ground Ginger
 
-## Cook chicken
+## Cook the wings
 
-- Sous vide the chicken wings at 165F for 2 hrs
-- Optional - In an air fryer or oven, Broil the chicken until crispy (2-3 mins).
+Choose one method.
+
+- **Sous vide** — Cook at 165°F for 2 hours. For crispier skin, air-fry or broil for 2 to 3 minutes.
+- **Oven** — Pat the wings dry, season and let rest for 30 minutes in the refrigerator. Heat the oven to 400°F. Arrange the wings on a wire rack over a foil-lined pan. Bake until the thickest part reaches 165°F, checking after 20 to 25 minutes. Broil for 2 to 3 minutes until crisp.
 
 ## Make spicy Sauce
 
