@@ -28,7 +28,6 @@ I have tried to make slab bacon dishes many times, and they have previously been
 ## Blanching 
 
 - We will add the pork to cold water in a large pot. Then, bring water to a boil.
-then drop the pork in.
 - Boil the pork for 3 - 5 minutes, then rinse clean with cold water.
 
 - Some online say to add ginger, green onion, Sichuan peppercorn, and sake to the boiling water before blanching.

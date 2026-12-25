@@ -1,0 +1,14 @@
+html { background: #faf8f2; color: #233833; }
+body { max-width: 42rem; margin: auto; padding: 3rem 6%; font: 1.125rem/1.55 Georgia, serif; }
+nav { font: bold 1rem/1.6 system-ui, sans-serif; border-bottom: 1px solid #ccc8b9; padding-bottom: 1rem; }
+nav a { margin-right: 1.5rem; }
+a { color: #10635d; text-underline-offset: .2em; }
+a:hover, a:focus { color: #a13e20; }
+h1, h2 { line-height: 1.15; }
+h1 { font-size: clamp(2rem, 6vw, 3.25rem); }
+h2 { margin-top: 1.5em; color: #964323; }
+li { margin: .5em 0; }
+ul { padding-left: 1.3em; }
+.destinations { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
+.destinations a { padding: 1.5rem; background: #e2ede6; font-size: 1.6rem; }
+.destinations a:last-child { background: #f6e5d3; }

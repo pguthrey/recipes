@@ -1,0 +1,9 @@
+#!/bin/bash
+set -eu
+cd "$(dirname "$0")"
+
+for source in markdown_versions/*.md; do
+  filename=$(basename "$source" .md)
+  title=$(sed -n '/^# /{s/^# //p;q;}' "$source")
+  pandoc "$source" --template=recipe.tmpl --metadata pagetitle="$title" -o "$filename.html"
+done
