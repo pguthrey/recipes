@@ -12,3 +12,19 @@ ul { padding-left: 1.3em; }
 .destinations { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
 .destinations a { padding: 1.5rem; background: #e2ede6; font-size: 1.6rem; }
 .destinations a:last-child { background: #f6e5d3; }
+
+.broth-guide { width: 100%; border-collapse: collapse; font-size: 1rem; line-height: 1.4; }
+.broth-guide th, .broth-guide td { padding: .7rem; text-align: left; vertical-align: top; border: 1px solid #ccc8b9; }
+.broth-guide thead th:nth-child(2) { background: #e2ede6; }
+.broth-guide thead th:nth-child(3) { background: #f6e5d3; }
+.broth-guide td { width: 42%; overflow-wrap: anywhere; }
+.broth-guide p, .broth-guide ul { margin: 0; padding: 0; list-style: none; }
+.broth-guide li { margin: .3rem 0 0; }
+.broth-guide ul + p { margin-top: 1rem; }
+@media (max-width: 36rem) {
+  .broth-guide tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .broth-guide thead th:first-child { display: none; }
+  .broth-guide tbody th { grid-column: 1 / -1; background: #f1eee5; }
+  .broth-guide td { width: auto; }
+  .broth-guide th, .broth-guide td { padding: .5rem; border: 0; border-bottom: 1px solid #ccc8b9; }
+}
